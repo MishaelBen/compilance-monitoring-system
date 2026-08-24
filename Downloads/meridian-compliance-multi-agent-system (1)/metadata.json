@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Compliance Multi-Agent System",
+  "description": "Production-grade multi-agent compliance monitoring system architecture, real-world scenario simulator, consensus engine, and audit workbench for tier-2 global banks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
